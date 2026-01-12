@@ -7,7 +7,8 @@ import degit from 'degit';
 const program = new Command();
 
 const templates = {
-  'wp': 'https://github.com/neatglyphs/summoner-template-wp.git',
+  'webscraper': 'https://github.com/neatglyphs/summoner-template-webscraper.git',
+  'wordpress': 'https://github.com/neatglyphs/summoner-template-wp.git',
 };
 
 program
